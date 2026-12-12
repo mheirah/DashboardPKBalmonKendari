@@ -1,0 +1,50 @@
+{
+ "sasaran": {
+  "SK.1": "Meningkatnya Kepatuhan dan Kualitas Pengendalian Spektrum Frekuensi Radio, Perangkat Telekomunikasi dan Layanan Telekomunikasi",
+  "SK.2": "Meningkatnya Kualitas Tata Kelola Ditjen Infrastruktur Digital yang Efektif dan Efisien"
+ },
+ "indikator": [
+  ["1.1","SK.1","Persentase Monitoring Penggunaan Spektrum Frekuensi Radio dan Pengenaan Sanksi Terhadap Pengguna Spektrum Frekuensi Radio di Kabupaten/Kota","%",80,637310000],
+  ["1.2","SK.1","Persentase Pemeriksaan Stasiun Radio dan Pengenaan Sanksi Pelanggaran Terhadap Pemeriksaan Stasiun Radio","%",100,256210000],
+  ["1.3","SK.1","Persentase Penyelesaian Gangguan Spektrum Frekuensi Radio","%",95,null],
+  ["1.4","SK.1","Persentase Monitoring Alat Perangkat Telekomunikasi","%",90,null],
+  ["1.5","SK.1","Persentase Tingkat Kepatuhan Standar Teknis Alat dan/atau Perangkat Telekomunikasi dan Digital","%",100,null],
+  ["1.6","SK.1","Persentase Penanganan Sanksi Denda Administratif","%",85,149045000],
+  ["1.7","SK.1","Persentase Terjaganya Operasional dan Fungsi Monitoring dari Stasiun Monitor Frekuensi Radio di UPT","%",86,214100000],
+  ["1.8","SK.1","Persentase Tersedianya Data Hasil Pengukuran Kualitas Layanan","%",100,null],
+  ["1.9","SK.1","Persentase Penyelenggaraan Layanan Sertifikasi Operator Radio (Penyelenggaraan UNAR, Bimtek dan Layanan MOTS)","%",100,131185000],
+  ["1.10","SK.1","Persentase Pelaksanaan Penanganan Piutang BHP Frekuensi Radio","%",100,11925000],
+  ["1.11","SK.1","Pemenuhan Nilai LKE Pembangunan Zona Integritas menuju WBK","Nilai",75,28900000],
+  ["1.12","SK.1","Pelaksanaan Survey Kepuasan Pelayanan Publik (IKM/IPKP)","Nilai",3.6,null],
+  ["1.13","SK.1","Pelaksanaan Survey Integritas Pelayanan Publik (IIPP/IPAK)","Nilai",9,null],
+  ["1.14","SK.1","Persentase Verifikasi Koordinat Site ISR","%",100,null],
+  ["2.1","SK.2","Nilai Kinerja Anggaran Loka Monitor Spektrum Frekuensi Radio Kendari Tahun 2026","Nilai",87.75,9399741000],
+  ["2.2","SK.2","Nilai Kualitas Pelaporan Keuangan Unit Akuntansi Kuasa Pengguna Anggaran (UAKPA)","Nilai",95,null]
+ ],
+ "capaian_cols": ["kode","bulan","target_bulan","capaian_bulan","capaian_sd","persen","realisasi","keterangan"],
+ "capaian": [
+  ["2.1",4,40,50.97,50.97,null,null,""],["2.1",5,60,64.03,64.03,null,null,""],["2.1",6,80,66.23,66.23,null,null,""],
+  ["2.1",7,80,70.19,70.19,null,null,""],["2.1",8,83,75.41,75.41,null,null,""],["2.1",9,85,71.52,71.52,null,null,""],
+  ["1.1",10,75,100,100,125,null,""],["1.2",10,60,95,95,95,null,""],["1.3",10,95,100,100,105.26,null,""],["1.4",10,75,100,100,111.11,null,""],
+  ["1.5",10,75,100,100,100,null,""],["1.6",10,75,100,100,117.65,null,""],["1.7",10,86,97.22,97.22,113.05,null,""],["1.8",10,70,94.12,94.12,94.12,null,""],
+  ["1.9",10,8.33,8.33,83.3,83.3,null,""],["1.10",10,100,100,100,100,null,""],["1.11",10,100,100,0,0,null,""],["1.12",10,3.6,3.97,3.97,110.28,null,""],
+  ["1.13",10,9,9,9,100,null,""],["1.14",10,15,0,97.55,97.55,null,""],["2.1",10,86,71.15,71.15,81.08,null,"IKPA 95,35; SMART 46,95. Capaian = (IKPA x 50%) + (SMART x 50%) = 47,68 + 23,47 = 71,15."],["2.2",10,15,15,100,105.26,null,"Selesai Agustus."],
+  ["1.1",11,75,100,100,125,564392127,"Kab/Kota termonitor 17 dari 17 wilayah kerja UPT; target 80% x 17 = 14 kab/kota; capaian 17/17 = 100%."],
+  ["1.2",11,80,100,100,100,219147635,"Remote site 1.709/1.709 target ISR; open shelter 231/231; pengukuran stasiun radio FM 17/17; stasiun TV DVB-T 10/10."],
+  ["1.3",11,95,100,100,105.26,null,"Tidak terdapat aduan gangguan pengguna spektrum frekuensi radio."],
+  ["1.4",11,80,100,100,111.11,null,"Perangkat termonitor 540 dari target 300; kab/kota monitoring APT 17."],
+  ["1.5",11,75,100,100,100,null,"Tindak lanjut pelanggaran 11 APT dari 11 data pelanggaran APT; 11/11 = 100%."],
+  ["1.6",11,75,100,100,117.65,56484500,"Surat tagihan terbayar 11; tindak lanjut belum terbayar x bobot 0; total surat tagihan 14."],
+  ["1.7",11,86,97.22,97.22,113.05,127934510,"SLA stasiun bergerak 94,44 (Mobil Mon DF1 88,89; DF2 100); SLA stasiun tetap/transportable 100 (Baubau 100; Konawe Selatan 100)."],
+  ["1.8",11,80,100,100,100,null,"Kab/kota sudah diukur (QoS) 17; target 80% = 14 kab/kota; 17/17 = 100%."],
+  ["1.9",11,8.33,8.33,91.63,91.63,64712200,"UNAR 6/6; Bimtek SJJD/SJJJ 1/1; Bimtek IKRAN 1/1; layanan MOTS 4/4."],
+  ["1.10",11,100,100,100,100,6402400,"Piutang dihubungi 341 dari target 341."],
+  ["1.11",11,100,100,0,0,28782500,"Rekap internal: penilaian mandiri LKE ZI 88,08 (pengungkit 49,33; hasil 38,75). Nilai di aplikasi Janji Kinerja masih 0."],
+  ["1.12",11,3.6,3.94,3.94,109.44,null,"Hasil survei 3,94 (skala 4); 26 responden."],
+  ["1.13",11,9,9.83,9.83,109.22,null,"Hasil survei 9,83 (skala 10); 26 responden."],
+  ["1.14",11,15,2.45,100,100,null,"Site ISR tidak sesuai ditindaklanjuti 915; sesuai 539; tidak sesuai 396; tidak aktif 3; Data Prima Aksi 938/938."],
+  ["2.1",11,87,79.01,79.01,90.04,7927340895,"IKPA 96,23; SMART 61,78. Capaian = (IKPA x 50%) + (SMART x 50%) = 48,12 + 30,89 = 79,01."],
+  ["2.2",11,5,15,100,105.26,null,"Hasil akhir penilaian laporan keuangan 100. Selesai Agustus."]
+ ],
+ "kinerja_bulanan": [70,76.92,100,100,100,98.92,92.98,99.43,98.94,92.18,93.37]
+}
